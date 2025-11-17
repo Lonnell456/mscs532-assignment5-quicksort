@@ -5,7 +5,7 @@ This repository contains deterministic and randomized Quicksort implementations,
 ## Files
 - quicksort.py
 - benchmark_quicksort.py
-- report.txt
+  
 
 ## How to Run
 python quicksort.py
